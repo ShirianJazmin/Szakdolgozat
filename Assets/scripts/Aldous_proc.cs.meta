@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 8fe761f983301fb43baebef93082bc4b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - folyoso: {instanceID: 0}
+  - egyajtos: {instanceID: 0}
+  - ketajtos: {instanceID: 0}
+  - kanyar: {instanceID: 0}
+  - T: {instanceID: 0}
+  - elagazas: {instanceID: 0}
+  - szoba: {instanceID: 0}
+  - faklya: {instanceID: 0}
+  - finishPrefab: {instanceID: 0}
+  - zombiePrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
